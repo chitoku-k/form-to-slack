@@ -6,7 +6,7 @@ toolchain go1.27.5
 
 require (
 	github.com/gin-contrib/cors v1.7.12
-	github.com/gin-gonic/gin v1.12.0
+	github.com/gin-gonic/gin v1.13.0
 	github.com/slack-go/slack v0.36.0
 	github.com/spf13/pflag v1.1.0
 	golang.org/x/sync v0.25.0
